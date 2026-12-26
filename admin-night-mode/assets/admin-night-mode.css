@@ -1,0 +1,214 @@
+/* Admin Night Mode — independent neutral charcoal palette */
+body.anm-dark-mode,
+body.anm-dark-mode #wpwrap,
+body.anm-dark-mode #wpcontent,
+body.anm-dark-mode #wpbody,
+body.anm-dark-mode #wpbody-content,
+body.anm-dark-mode .wrap,
+body.anm-dark-mode .interface-interface-skeleton,
+body.anm-dark-mode .edit-post-layout,
+body.anm-dark-mode .block-editor,
+body.anm-dark-mode .components-panel,
+body.anm-dark-mode .woocommerce-layout,
+body.anm-dark-mode .woocommerce-layout__header {
+  --anm-bg: #17191d;
+  --anm-panel: #202329;
+  --anm-raised: #292d34;
+  --anm-border: #383d45;
+  --anm-text: #e8eaf0;
+  --anm-muted: #aeb4bf;
+  --anm-input: #1b1e23;
+  --anm-link: #9dbcfb;
+  background-color: var(--anm-bg) !important;
+  color: var(--anm-text) !important;
+}
+
+body.anm-dark-mode #adminmenuback,
+body.anm-dark-mode #adminmenuwrap,
+body.anm-dark-mode #adminmenu,
+body.anm-dark-mode #adminmenu .wp-submenu,
+body.anm-dark-mode #wpadminbar {
+  background: #111317 !important;
+  color: #e8eaf0 !important;
+}
+
+body.anm-dark-mode #adminmenu a,
+body.anm-dark-mode #adminmenu div.wp-menu-name,
+body.anm-dark-mode #adminmenu .wp-submenu a,
+body.anm-dark-mode #wpadminbar a,
+body.anm-dark-mode #wpadminbar .ab-label {
+  color: #d9dde5 !important;
+}
+
+body.anm-dark-mode #adminmenu li:hover > a,
+body.anm-dark-mode #adminmenu li.current > a,
+body.anm-dark-mode #adminmenu li.wp-has-current-submenu > a,
+body.anm-dark-mode #adminmenu .wp-submenu a:hover,
+body.anm-dark-mode #wpadminbar .ab-item:hover {
+  background: #292d34 !important;
+  color: #fff !important;
+}
+
+body.anm-dark-mode .postbox,
+body.anm-dark-mode .stuffbox,
+body.anm-dark-mode .card,
+body.anm-dark-mode .welcome-panel,
+body.anm-dark-mode .notice,
+body.anm-dark-mode .woocommerce-card,
+body.anm-dark-mode .components-card,
+body.anm-dark-mode .interface-complementary-area,
+body.anm-dark-mode .edit-post-sidebar,
+body.anm-dark-mode .editor-post-publish-panel,
+body.anm-dark-mode .media-frame,
+body.anm-dark-mode .attachments-browser,
+body.anm-dark-mode .attachment-details,
+body.anm-dark-mode .plugin-card,
+body.anm-dark-mode .theme,
+body.anm-dark-mode .theme-browser .theme {
+  background: #202329 !important;
+  color: #e8eaf0 !important;
+  border-color: #383d45 !important;
+  box-shadow: none !important;
+}
+
+body.anm-dark-mode h1,
+body.anm-dark-mode h2,
+body.anm-dark-mode h3,
+body.anm-dark-mode h4,
+body.anm-dark-mode h5,
+body.anm-dark-mode h6,
+body.anm-dark-mode p,
+body.anm-dark-mode label,
+body.anm-dark-mode th,
+body.anm-dark-mode td,
+body.anm-dark-mode legend,
+body.anm-dark-mode .description,
+body.anm-dark-mode .form-table th,
+body.anm-dark-mode .subsubsub,
+body.anm-dark-mode .tablenav,
+body.anm-dark-mode .row-title,
+body.anm-dark-mode .wp-heading-inline {
+  color: #e8eaf0 !important;
+}
+
+body.anm-dark-mode a,
+body.anm-dark-mode .page-title-action {
+  color: #9dbcfb;
+}
+
+body.anm-dark-mode input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]),
+body.anm-dark-mode select,
+body.anm-dark-mode textarea,
+body.anm-dark-mode .components-text-control__input,
+body.anm-dark-mode .components-select-control__input,
+body.anm-dark-mode .select2-container .select2-selection,
+body.anm-dark-mode .select2-dropdown {
+  background: #1b1e23 !important;
+  color: #e8eaf0 !important;
+  border-color: #454b55 !important;
+  box-shadow: none !important;
+}
+
+body.anm-dark-mode input::placeholder,
+body.anm-dark-mode textarea::placeholder {
+  color: #929aa7 !important;
+}
+
+body.anm-dark-mode input[type="checkbox"],
+body.anm-dark-mode input[type="radio"] {
+  filter: brightness(.9);
+}
+
+body.anm-dark-mode .button,
+body.anm-dark-mode .button-secondary,
+body.anm-dark-mode .components-button:not(.is-primary):not(.is-destructive) {
+  background: #303640 !important;
+  color: #edf0f5 !important;
+  border-color: #4a515d !important;
+}
+
+body.anm-dark-mode .button-primary,
+body.anm-dark-mode .components-button.is-primary {
+  background: #42618e !important;
+  color: #fff !important;
+  border-color: #5578aa !important;
+}
+
+body.anm-dark-mode .wp-list-table,
+body.anm-dark-mode .widefat,
+body.anm-dark-mode .striped > tbody > :nth-child(odd),
+body.anm-dark-mode .alternate {
+  background: #202329 !important;
+  color: #e8eaf0 !important;
+}
+
+body.anm-dark-mode .wp-list-table th,
+body.anm-dark-mode .wp-list-table td,
+body.anm-dark-mode .widefat th,
+body.anm-dark-mode .widefat td,
+body.anm-dark-mode .form-table td,
+body.anm-dark-mode .form-table th {
+  border-color: #383d45 !important;
+}
+
+body.anm-dark-mode .notice,
+body.anm-dark-mode .updated,
+body.anm-dark-mode .error {
+  background: #222832 !important;
+  color: #e8eaf0 !important;
+}
+
+body.anm-dark-mode .notice-success,
+body.anm-dark-mode .woocommerce-message { border-inline-start-color: #4f9d79 !important; }
+body.anm-dark-mode .notice-warning { border-inline-start-color: #c69b4c !important; }
+body.anm-dark-mode .notice-error,
+body.anm-dark-mode .woocommerce-error { border-inline-start-color: #c66b70 !important; }
+
+body.anm-dark-mode .woocommerce .woocommerce-MyAccount-content,
+body.anm-dark-mode .woocommerce .woocommerce-table,
+body.anm-dark-mode .woocommerce table.shop_table {
+  background-color: #202329 !important;
+  color: #e8eaf0 !important;
+  border-color: #383d45 !important;
+}
+
+body.anm-dark-mode .woocommerce table.shop_table th,
+body.anm-dark-mode .woocommerce table.shop_table td,
+body.anm-dark-mode .woocommerce .woocommerce-table th,
+body.anm-dark-mode .woocommerce .woocommerce-table td {
+  border-color: #383d45 !important;
+}
+
+body.anm-dark-mode .components-popover__content,
+body.anm-dark-mode .components-dropdown-menu__menu,
+body.anm-dark-mode .components-modal__content,
+body.anm-dark-mode .media-modal,
+body.anm-dark-mode .wp-dialog,
+body.anm-dark-mode .ui-dialog,
+body.anm-dark-mode .select2-dropdown {
+  background: #202329 !important;
+  color: #e8eaf0 !important;
+  border-color: #383d45 !important;
+}
+
+body.anm-dark-mode .components-menu-item__button,
+body.anm-dark-mode .components-tab-panel__tabs-item,
+body.anm-dark-mode .components-panel__body-title,
+body.anm-dark-mode .components-base-control__label,
+body.anm-dark-mode .components-notice {
+  color: #e8eaf0 !important;
+}
+
+body.anm-dark-mode hr,
+body.anm-dark-mode .wp-header-end {
+  border-color: #383d45 !important;
+}
+
+#wpadminbar #wp-admin-bar-anm-toggle > .ab-item {
+  cursor: pointer;
+  font-weight: 600;
+}
+#wpadminbar #wp-admin-bar-anm-toggle > .ab-item:before {
+  content: "◐";
+  margin-right: 5px;
+}
